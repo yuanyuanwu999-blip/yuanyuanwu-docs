@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>公司内部教程资料</title>
+  <meta name="description" content="公司教程、操作指南与相关资料统一查阅入口">
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:#f7f8fb;color:#25314a}button,input{font:inherit}.top{height:68px;position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:#ffffffee;border-bottom:1px solid #e6e9f0;backdrop-filter:blur(12px)}.brand{display:flex;align-items:center;gap:11px;font-weight:750}.logo{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(135deg,#7659ee,#a96ae8);color:#fff}.actions{display:flex;align-items:center;gap:10px;color:#718097;font-size:13px}.dot{width:7px;height:7px;border-radius:50%;background:#36b779}.theme,.menu{width:36px;height:36px;border:1px solid #e6e9f0;border-radius:10px;background:#fff;cursor:pointer}.menu{display:none}.shell{display:grid;grid-template-columns:300px 1fr;padding-top:68px;min-height:100vh}.side{position:fixed;top:68px;bottom:0;width:300px;padding:24px 20px;overflow:auto;background:#fff;border-right:1px solid #e6e9f0}.search{display:flex;align-items:center;gap:8px;height:42px;padding:0 11px;margin-bottom:25px;border:1px solid #e6e9f0;border-radius:11px;background:#f7f8fb}.search input{min-width:0;flex:1;border:0;outline:0;background:transparent}.group{margin-bottom:21px}.group h3{margin:0 0 7px 10px;color:#788398;font-size:12px}.nav{width:100%;padding:8px 10px;border:0;border-radius:8px;background:transparent;color:#68758b;text-align:left;cursor:pointer}.nav:hover{background:#f5f3ff}.nav.active{background:#7659ee16;color:#7256df;font-weight:700}.side-foot{padding-top:18px;border-top:1px solid #e6e9f0;color:#8a94a7;font-size:12px;text-align:center}.content{grid-column:2;width:min(920px,calc(100% - 64px));margin:auto;padding:50px 0 60px}.crumb{margin-bottom:42px;color:#7b879a;font-size:13px}.eyebrow{color:#7357df;font-size:11px;font-weight:800;letter-spacing:.15em}.content h1{margin:12px 0 18px;font-size:clamp(38px,5vw,58px);letter-spacing:-.05em}.lead{max-width:720px;color:#6f7b91;font-size:17px;line-height:1.9}.notice{display:flex;gap:14px;margin-top:30px;padding:18px 20px;border:1px solid #7659ee30;border-radius:14px;background:#7659ee0d}.notice b:first-child{flex:0 0 25px;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#7659ee;color:#fff}.notice p{margin:6px 0 0;color:#6f7b91;font-size:13px}.title{margin:42px 0 16px;font-size:18px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{padding:20px;border:1px solid #e6e9f0;border-radius:14px;background:#fff}.card strong{display:block}.card p{margin:8px 0 0;color:#748097;font-size:13px;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cat{min-height:120px;padding:18px;border:1px solid #e6e9f0;border-radius:14px;background:#fff}.cat span{display:block;margin-bottom:24px;color:#7659ee;font-size:11px;font-weight:800}.cat small{display:block;margin-top:7px;color:#7b879a}.foot{display:flex;justify-content:space-between;margin-top:50px;padding-top:20px;border-top:1px solid #e6e9f0;color:#7b879a;font-size:12px}.dark{background:#10131b;color:#edf0f7}.dark .top,.dark .side,.dark .card,.dark .cat,.dark .theme{background:#171b26;border-color:#2b3140}.dark .search{background:#10131b;border-color:#2b3140}.dark input{color:#edf0f7}.back{display:none}
+    @media(max-width:820px){.top{padding:0 16px}.menu{display:block}.status{display:none}.shell{display:block}.side{left:-310px;transition:.2s;z-index:4;box-shadow:12px 0 30px #0003}.side.open{left:0}.content{width:min(100% - 32px,680px);padding-top:34px}.grid{grid-template-columns:1fr 1fr}.back.show{display:block;position:fixed;inset:68px 0 0;z-index:3;border:0;background:#11182766}}@media(max-width:560px){.cards,.grid{grid-template-columns:1fr}.brand{font-size:14px}.foot{flex-direction:column;gap:8px}}
+  </style>
+</head>
+<body>
+<main id="site">
+  <header class="top"><button class="menu" onclick="toggleMenu()">☰</button><div class="brand"><span class="logo">圆</span>公司内部教程资料</div><div class="actions"><span class="dot"></span><span class="status">持续更新</span><button class="theme" onclick="toggleTheme()">☾</button></div></header>
+  <div class="shell">
+    <aside class="side" id="side"><div class="search">⌕<input id="search" placeholder="搜索教程" oninput="filterNav()"></div>
+      <div id="nav">
+        <section class="group"><h3>快速开始</h3><button class="nav active">欢迎使用</button><button class="nav">如何查找教程</button><button class="nav">如何下载资料</button></section>
+        <section class="group"><h3>OpenClaw 教程</h3><button class="nav">安装与启动</button><button class="nav">飞书机器人配置</button><button class="nav">常见故障排查</button></section>
+        <section class="group"><h3>Codex 教程</h3><button class="nav">桌面版安装</button><button class="nav">项目与工作区</button><button class="nav">常用操作</button></section>
+        <section class="group"><h3>Claude Code 教程</h3><button class="nav">安装配置</button><button class="nav">接入第三方模型</button><button class="nav">常见问题</button></section>
+        <section class="group"><h3>模型与接口配置</h3><button class="nav">模型选择说明</button><button class="nav">API 地址配置</button><button class="nav">额度与用量</button></section>
+        <section class="group"><h3>文件与相关资料</h3><button class="nav">软件下载</button><button class="nav">模板文件</button><button class="nav">其他附件</button></section>
+      </div><div class="side-foot">内部教程资料中心</div>
+    </aside>
+    <article class="content"><div class="crumb">教程中心　/　<span id="crumb">欢迎使用</span></div><div class="eyebrow">YUANYUANWU KNOWLEDGE BASE</div><h1 id="heading">欢迎使用</h1><p class="lead">这里是公司教程、操作指南与相关资料的统一查阅入口。员工可以直接阅读、搜索和复制内容。</p>
+      <div class="notice"><b>i</b><div><strong>当前为网站第一版</strong><p>目录结构已经准备好，后续可以通过 GitHub 网页逐步添加教程、图片和附件。</p></div></div>
+      <h2 class="title">开始使用</h2><div class="cards"><div class="card"><strong>⌕　查找教程</strong><p>使用左侧目录或搜索框快速定位内容。</p></div><div class="card"><strong>↓　下载资料</strong><p>查看和下载文档、软件与模板文件。</p></div></div>
+      <h2 class="title">内容分类</h2><div class="grid"><div class="cat"><span>01</span><strong>OpenClaw 教程</strong><small>安装、配置与故障排查</small></div><div class="cat"><span>02</span><strong>Codex 教程</strong><small>桌面版与项目使用</small></div><div class="cat"><span>03</span><strong>Claude Code 教程</strong><small>安装和模型接入</small></div><div class="cat"><span>04</span><strong>模型与接口配置</strong><small>API、模型与额度</small></div><div class="cat"><span>05</span><strong>文件与相关资料</strong><small>软件、模板和附件</small></div></div>
+      <footer class="foot"><span>最后更新：2026 年 8 月</span><span>如内容有误，请联系资料管理员</span></footer>
+    </article>
+  </div><button class="back" id="back" onclick="toggleMenu()"></button>
+</main>
+<script>
+function toggleTheme(){document.getElementById('site').classList.toggle('dark')}
+function toggleMenu(){document.getElementById('side').classList.toggle('open');document.getElementById('back').classList.toggle('show')}
+document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('heading').textContent=b.textContent;document.getElementById('crumb').textContent=b.textContent;if(innerWidth<821)toggleMenu()})
+function filterNav(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.group').forEach(g=>{let hit=false;g.querySelectorAll('.nav').forEach(b=>{let show=(g.textContent+' '+b.textContent).toLowerCase().includes(q);b.style.display=show?'block':'none';if(show)hit=true});g.style.display=hit?'block':'none'})}
+</script>
+</body></html>
